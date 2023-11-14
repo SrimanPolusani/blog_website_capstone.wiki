@@ -1,8 +1,8 @@
 # Description
-This website does User authentication and passwords are encrypted (hashed and salted) using werkzeug.security. Only admin of the website can add and delete the blogs. Some features of the website like commenting requires authentication. All the data is handed using SQLite database. All html files are stored in templates folder as per Flask framework requirements.
+This project does user authentication and password encryption (hashed and salted) using flask-login and werkzeug.security for a blogging website. Only admin of the website can add and delete the blogs. Some features of the website like commenting requires authentication. All the data is handed using SQLite database. Jinja is used to code the backend logic with python programming in between HTML code 
 
 # Tools Used
-* Frameworks & Modules: Flask, Flask-CKEditor, Flask-Login, WTForms, SQLAlchemy, Werkzeug, Stmplib, Requests and Functools
+* Frameworks & Modules: Flask, Flask-CKEditor, Flask-Login, WTForms, Jinja, SQLAlchemy, Werkzeug, Stmplib, Requests and Functools
 * Programming Language: Python 3
 
 # Code
