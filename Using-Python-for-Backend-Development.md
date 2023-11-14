@@ -8,7 +8,7 @@ This project does user authentication and password encryption (hashed and salted
 # Code
 1. main.py
 ```Python
-from flask import Flask, render_template, redirect, url_for, flash
+from flask import Flask, render_template, redirect, url_for
 from flask_bootstrap import Bootstrap
 from flask_ckeditor import CKEditor
 from datetime import date
